@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La question 💜</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="badge">💐 Pour toi</div>
+      <h1 class="title">Chloé…</h1>
+      <p class="subtitle">J’ai une question à te poser.</p>
+    </header>
+
+    <section class="card fade-in">
+      <div class="center">
+        <h2 class="big">Veux-tu être ma Valentine ? 💜</h2>
+        <p class="soft">
+          Peu importe la réponse, je voulais juste te dire une chose :
+          je suis heureux de t’avoir dans ma vie.
+        </p>
+
+        <div class="buttons">
+          <button class="btn btn-yes" id="btnOui">Oui 💜</button>
+
+          <a class="btn btn-ghost" href="index.html">Revenir à l’histoire</a>
+        </div>
+
+        <div class="result hidden" id="result">
+          <p class="result-text">Je savais que c’était toi… 💜</p>
+          <p class="result-sub">Joyeuse Saint-Valentin, mon cœur.</p>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const btn = document.getElementById('btnOui');
+      const result = document.getElementById('result');
+      btn.addEventListener('click', () => {
+        result.classList.remove('hidden');
+        btn.disabled = true;
+        btn.textContent = "Oui 💜 (validé)";
+      });
+    </script>
+  </main>
+</body>
+</html>
